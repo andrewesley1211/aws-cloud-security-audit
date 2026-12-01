@@ -1,6 +1,6 @@
 # aws-cloud-security-audit
 AWS IAM least-privilege audit: identified over-privileged roles, remediated policies, and hardened S3 and CloudTrail configurations in a simulated environment
-# ☁️ AWS Cloud Security Audit
+#  AWS Cloud Security Audit
 
 ![AWS IAM](https://img.shields.io/badge/AWS_IAM-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![CloudTrail](https://img.shields.io/badge/CloudTrail-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
@@ -11,7 +11,7 @@ AWS IAM least-privilege audit: identified over-privileged roles, remediated poli
 
 ---
 
-## 📋 Project Overview
+##  Project Overview
 
 This project simulates an AWS cloud security audit performed on a poorly configured AWS environment. The goal was to identify security misconfigurations, enforce least-privilege access principles, and document findings in a structured audit report — mirroring real-world cloud security engagements.
 
@@ -19,7 +19,7 @@ This project simulates an AWS cloud security audit performed on a poorly configu
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 - Audit IAM users, roles, groups, and policies for over-permissions
 - Identify and remediate wildcard (*) actions and resource statements
